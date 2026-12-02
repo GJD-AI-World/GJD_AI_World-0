@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Portfolio of Gaddangi Jaman Dora (GJD_AI_World) — Aspiring Data Analyst & Forward Deployed Engineer Learner from Paderu, Andhra Pradesh.">
+  <title>GJD_AI_World | Gaddangi Jaman Dora Portfolio</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="vault-locked-mode">
+
+  <!-- Robbery Movie Vault Locker Intro Screen (AI Matrix Rain Canvas & 6s Fast Opening) -->
+  <div id="vault-screen" class="vault-screen">
+    <canvas id="vault-matrix-canvas"></canvas>
+
+    <div class="vault-caution-bar">/// CLASSIFIED ARCHIVE // SYSTEM: GJD_AI_WORLD // RESTRICTED ACCESS ///</div>
+    <div class="vault-caution-bar vault-caution-bottom">/// HIGH SECURITY CLEARANCE REQUIRED // AES-256 QUANTUM LOCK ///</div>
+
+    <!-- Parting Heavy Steel Vault Doors -->
+    <div class="vault-door-half vault-door-left"></div>
+    <div class="vault-door-half vault-door-right"></div>
+
+    <!-- Center Rotary Dial, Countdown HUD & Cyber Heist Terminal -->
+    <div class="vault-core-stage">
+      <div class="vault-countdown-hud">
+        <span>AI QUANTUM DECRYPTION</span>
+        <span id="vault-timer-display" class="vault-timer-display">6.00s</span>
+      </div>
+
+      <div class="vault-progress-track">
+        <div id="vault-progress-fill" class="vault-progress-fill"></div>
+      </div>
+
+      <div class="vault-wheel-wrap">
+        <div id="vault-wheel-dial" class="vault-wheel-dial">
+          <div class="vault-dial-center">GJD</div>
+        </div>
+      </div>
+
+      <div class="vault-status-indicator">
+        <span id="vault-status-led" class="vault-status-led locked"></span>
+        <span id="vault-status-text" style="color: #f43f5e; font-weight: bold;">SECURITY LOCK ACTIVE // DECODING AI STREAM...</span>
+      </div>
+
+      <div class="vault-terminal-box" id="vault-terminal-body"></div>
+
+      <button type="button" id="vault-bypass-btn" class="vault-bypass-btn">
+        BYPASS CIPHER &amp; ENTER NOW ↗
+      </button>
+    </div>
+  </div>
+
+  <!-- 3D Custom Cursor -->
+  <div id="cursor-dot" class="cursor-dot"></div>
+  <div id="cursor-ring" class="cursor-ring"></div>
+
+  <!-- Fixed Profile Cover Background (1920x1080 proportion) -->
+  <div class="profile-cover-container">
+    <img id="profile-cover-img" class="profile-cover-image" src="assets/profile-banner.png" alt="Gaddangi Jaman Dora - Profile Cover Banner">
+  </div>
+  <div id="profile-cover-overlay" class="profile-cover-overlay"></div>
+  <canvas id="cover-particles-canvas" class="cover-particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Glows -->
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- Sticky Top Navigation -->
+  <header class="main-nav">
+    <div class="nav-brand">
+      <!-- Monogram replaced with GJD_AI_World -->
+      <a class="monogram gjd-monogram" href="#home" aria-label="GJD AI World"><span id="nav-typed-brand">GJD_AI_World</span><span>.</span></a>
+      <span class="nav-status"><i class="status-dot"></i> OPEN TO OPPORTUNITIES</span>
+    </div>
+    
+    <nav class="nav-menu">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#learning">FDE Stack</a>
+      <a href="#work">Projects</a>
+      <a href="#credentials">Certificates</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="resume.html">Resume ↗</a>
+    </nav>
+
+  </header>
+
+
+  <div class="site-wrapper" id="home">
+    
+    <!-- Hero Frontpage Section (Full 1920x1080 Viewport) -->
+    <section class="hero-frontpage">
+      <div class="hero-content">
+        
+        <!-- Story Callout on Frontpage: Non-tech roots to future tech expert -->
+        <div class="story-badge-highlight wipe-3d-card">
+          <span class="badge-icon">⚡</span>
+          <div>
+            <strong class="hero-intro-type">FROM NON-TECHNICAL BACKGROUND TO FUTURE TECH EXPERT</strong>
+            <div class="hero-intro-type" style="font-size: 11px; color: #a4c9e4; margin-top: 2px;">
+              Transforming mechanical discipline into elite software engineering &amp; data solutions.
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-eyebrow wipe-3d-label">
+          <span>★</span> <span class="hero-intro-type">ASPIRING DATA ANALYST &amp; FORWARD DEPLOYED ENGINEER LEARNER</span>
+        </div>
+
+        <!-- Silent Repeating Letter-by-Letter Typewriter for Name -->
+        <h1 class="hero-name">
+          <span id="hero-typed-name" class="gradient-name">GADDANGI JAMAN DORA</span><span class="name-cursor">|</span>
+        </h1>
+
+        <!-- Multi-Color Dynamic Typing Headline -->
+        <div class="hero-typing-wrap">
+          <span class="typing-lead">Driven by </span>
+          <span id="hero-typed-text" class="dynamic-typed type-cyan">Forward Deployed Engineer Learner</span>
+          <span class="typing-cursor">|</span>
+        </div>
+
+        <p class="hero-bio">
+          I do not come from a traditional computer science background. My journey began in technical trades with an 
+          <strong>ITI Fitter distinction (91.3%)</strong>. Driven by an unstoppable passion to conquer technology and 
+          <strong>become a world-class tech expert in my future</strong>, I am undergoing intensive Forward Deployed Engineer (FDE) 
+          training at <strong>Aarohan Institution (Pedabayalu Campus) with Fynity Innovation</strong>. 
+          I engineer full-stack web applications and data pipelines that solve real community challenges.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#credentials" class="btn-primary">
+            <span>Explore Certificates &amp; Skills</span> ↗
+          </a>
+          <a href="#work" class="btn-secondary">
+            <span>View Featured Projects</span> ↗
+          </a>
+          <button type="button" onclick="window.replayVaultIntro()" class="btn-secondary" title="Replay 6s Robbery Movie Vault Scene">
+            <span>Replay Vault Heist 🔓</span>
+          </button>
+        </div>
+
+        <!-- 3D Floating Stat Cards (Wipe Effects + Tilt) -->
+        <div class="hero-stat-grid">
+          <div class="hero-stat-card wipe-3d-card">
+            <div class="stat-icon">📜</div>
+            <span class="stat-label">INFOSYS CERTIFIED</span>
+            <span class="stat-value">5x Springboard Badges</span>
+          </div>
+          <div class="hero-stat-card wipe-3d-card">
+            <div class="stat-icon">⚡</div>
+            <span class="stat-label">LEARNING AT</span>
+            <span class="stat-value">Arohan &amp; Fynity (Pedabayalu)</span>
+          </div>
+          <div class="hero-stat-card wipe-3d-card">
+            <div class="stat-icon">🎓</div>
+            <span class="stat-label">ITI FITTER TRADE</span>
+            <span class="stat-value">91.3% Distinction</span>
+            <a class="stat-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Government+RITI+Chinthapalli+Andhra+Pradesh" target="_blank" rel="noreferrer">📍 Government R.I.T.I., Chinthapalli ↗</a>
+          </div>
+          <div class="hero-stat-card wipe-3d-card">
+            <div class="stat-icon">📍</div>
+            <span class="stat-label">BASED IN</span>
+            <a class="stat-value stat-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Paderu+Visakhapatnam+Andhra+Pradesh" target="_blank" rel="noreferrer">📍 Paderu, Visakhapatnam, AP ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>SCROLL TO EXPLORE</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+      </div>
+    </section>
+
+    <!-- 01 About Section -->
+    <section class="section-block" id="about">
+      <div class="wipe-3d-label"><span>[ LABEL // 01 ]</span> ABOUT GADDANGI JAMAN DORA</div>
+      <h2 class="section-heading" data-text="From Non-Tech Roots to Tech Expert in the Making">
+        From Non-Tech Roots to <span class="gradient-name">Tech Expert in the Making</span>
+      </h2>
+      
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Coming from Paderu, Visakhapatnam, Andhra Pradesh, I am living proof that passion and relentless dedication outweigh past limitations. 
+            I did not start with an expensive technical degree or early access to computers. My technical education began in hands-on mechanical trade 
+            at Government R.I.T.I., Chinthapalli, where I graduated with a <strong>91.3% distinction in Fitter trade</strong>.
+          </p>
+          <p>
+            That discipline taught me systematic problem solving, precision, and endurance. Driven by an intense hunger to become an elite tech expert, 
+            I transitioned into modern software engineering. Enrolled at <strong>Aarohan Institution (Pedabayalu Campus) with Fynity Innovation</strong> 
+            in the Forward Deployed Engineer track, I am mastering Python, Django, SQL databases, Data Analytics, and modern responsive web systems.
+          </p>
+          <p>
+            My mission is clear: to combine rigorous software engineering with on-the-ground deployment to build technological solutions 
+            for rural institutions, healthcare, and community administration.
+          </p>
+        </div>
+
+        <div class="facts-container">
+          <div class="fact-box wipe-3d-card">
+            <span class="fact-label">LOCATION</span>
+            <strong>Paderu, Andhra Pradesh</strong>
+          </div>
+          <div class="fact-box wipe-3d-card">
+            <span class="fact-label">SPOKEN LANGUAGES</span>
+            <strong>Telugu · English · Hindi</strong>
+          </div>
+          <div class="fact-box wipe-3d-card">
+            <span class="fact-label">AGE</span>
+            <strong>25 Years Old</strong>
+          </div>
+          <div class="fact-box wipe-3d-card">
+            <span class="fact-label">TARGET AMBITION</span>
+            <strong>Elite Tech Expert &amp; FDE</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Education Section -->
+    <section class="section-block" id="education">
+      <div class="wipe-3d-label"><span>[ LABEL // 02 ]</span> ACADEMIC RECORD</div>
+      <h2 class="section-heading" data-text="My Educational Foundation">
+        My Educational <span class="gradient-name">Foundation</span>
+      </h2>
+      <p class="section-desc">Consistent hard work, high distinction in technical trade, and academic commitment.</p>
+
+      <div class="education-viewport">
+        <div class="timeline">
+        <article class="timeline-item wipe-3d-card">
+          <div class="timeline-year">2020</div>
+          <div class="timeline-content">
+            <h3>ITI · Fitter Trade (Distinction)</h3>
+            <p><a class="education-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Government+RITI+Chinthapalli+Andhra+Pradesh" target="_blank" rel="noreferrer">📍 Government R.I.T.I., Chinthapalli, Andhra Pradesh ↗</a></p>
+          </div>
+          <div class="timeline-score">91.3% Distinction</div>
+        </article>
+
+        <article class="timeline-item wipe-3d-card">
+          <div class="timeline-year">2017</div>
+          <div class="timeline-content">
+            <h3>Intermediate (Science / MPC)</h3>
+            <p>A.P.T.W.R. Junior College for Boys, Araku Valley</p>
+          </div>
+          <div class="timeline-score">67.4%</div>
+        </article>
+
+        <article class="timeline-item wipe-3d-card">
+          <div class="timeline-year">2015</div>
+          <div class="timeline-content">
+            <h3>SSC (Secondary School Certificate)</h3>
+            <p>A.P.T.W.A.H. School, Aradakota, Andhra Pradesh</p>
+          </div>
+          <div class="timeline-score">7.3 GPA (as provided)</div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Learning & Tech Stacks -->
+    <section class="section-block" id="learning">
+      <div class="wipe-3d-label"><span>[ LABEL // 03 ]</span> INTENSIVE TRACK</div>
+      <h2 class="section-heading" data-text="Forward Deployed Engineering Track">
+        Forward Deployed <span class="gradient-name">Engineering Track</span>
+      </h2>
+      
+      <div class="learning-card wipe-3d-card learning-card-animated">
+        <span class="learning-badge">● CURRENT INTENSIVE PROGRAM · ENROLLED OCT 2026</span>
+        <h3 class="project-title project-loop-title" data-title="Forward Deployed Engineer (FDE)">
+          <span class="typed-project-heading">Forward Deployed Engineer (FDE)</span><span class="project-typing-cursor">|</span>
+        </h3>
+        <p>
+          Enrolled at <strong>Aarohan with Fynity Innovation Institution, Pedabayalu Campus</strong>. 
+          Mastering the full stack from high-impact data analytics to production web architecture, 
+          bridging business requirements and software deployments directly on-site.
+        </p>
+
+        <!-- Tech Stacks with 3D Wipe Effects -->
+        <div class="stack-tags">
+          <span class="wipe-3d-stack type-label-tag" data-label="Data Analytics">Data Analytics</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="Microsoft Excel">Microsoft Excel</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="SQL Databases">SQL Databases</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="Python">Python</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="Django Framework">Django Framework</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="Power BI">Power BI</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="HTML5 &amp; Modern CSS3">HTML5 &amp; Modern CSS3</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="JavaScript (ES6+)">JavaScript (ES6+)</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="Responsive Design">Responsive Design</span>
+          <span class="wipe-3d-stack type-label-tag" data-label="FDE Problem Solving">FDE Problem Solving</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Selected Projects -->
+    <section class="section-block" id="work">
+      <div class="wipe-3d-label"><span>[ LABEL // 04 ]</span> REAL-WORLD SOLUTIONS</div>
+      <h2 class="section-heading" data-text="Featured Software Projects">
+        Featured <span class="gradient-name">Software Projects</span>
+      </h2>
+      <p class="section-desc">Projects engineered specifically around grassroots community needs and healthcare initiatives.</p>
+
+      <div class="project-grid">
+        
+        <!-- Project 1: YTC Students Attendence -->
+        <article class="project-card wipe-3d-card project-wipe-showcase" id="project-card-ytc">
+          <div class="project-meta-top">
+            <span class="project-no">PROJECT 01 / INSTITUTIONAL PORTAL</span>
+            <span class="project-status-badge">Deployed Initiative</span>
+          </div>
+          <div class="project-icon-box">📋</div>
+          <h3 class="project-title project-loop-title" data-title="YTC Students Attendence">
+            <span class="typed-project-heading">YTC Students Attendence</span><span class="project-typing-cursor">|</span>
+          </h3>
+          <span class="project-institution">Institution: <strong>Arohan Institution, Pedabayalu Campus</strong></span>
+          <p class="project-summary">
+            A comprehensive, digital attendance and student records management portal engineered specifically for the 
+            Youth Training Centre (YTC) at Arohan Institution, Pedabayalu Campus. Replaced manual paperwork with real-time 
+            attendance logging, automated student absence tracking, and dynamic reporting for instructors and administrators.
+          </p>
+          <div class="project-stack-wrap project-bottom-labels">
+            <span class="wipe-3d-stack type-label-tag" data-label="Django">Django</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="Python">Python</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="SQLite / PostgreSQL">SQLite / PostgreSQL</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="HTML5">HTML5</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="CSS3 Responsive">CSS3 Responsive</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="JavaScript">JavaScript</span>
+          </div>
+        </article>
+
+        <!-- Project 2: Aarogya Drishti -->
+        <article class="project-card wipe-3d-card project-wipe-showcase" id="project-card-aarogya">
+          <div class="project-meta-top">
+            <span class="project-no">PROJECT 02 / HEALTHCARE &amp; TRIBAL WELFARE</span>
+            <span class="project-status-badge">Public Health Impact</span>
+          </div>
+          <div class="project-icon-box">🩺</div>
+          <h3 class="project-title project-loop-title" data-title="Aarogya Drishti">
+            <span class="typed-project-heading">Aarogya Drishti</span><span class="project-typing-cursor">|</span>
+          </h3>
+          <span class="project-institution">Domain: <strong>Rural Health Monitoring &amp; Diagnosis</strong></span>
+          <p class="project-summary">
+            A health-focused portal built to tackle healthcare accessibility hurdles across tribal and rural Agency regions. 
+            Provides an intuitive platform for symptom screening, patient record tracking, visual health risk indicators, 
+            and connecting community workers with preventive health insights.
+          </p>
+          <div class="project-stack-wrap project-bottom-labels">
+            <span class="wipe-3d-stack type-label-tag" data-label="Healthcare Analytics">Healthcare Analytics</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="Python">Python</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="Web Applications">Web Applications</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="Responsive UI">Responsive UI</span>
+            <span class="wipe-3d-stack type-label-tag" data-label="Data Visualization">Data Visualization</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 05 Certificates & Learning Journey Showcase -->
+    <section class="section-block" id="credentials">
+      <div class="wipe-3d-label"><span>[ LABEL // 05 ]</span> CREDENTIALS &amp; MILESTONES</div>
+      
+      <div class="cert-section-header">
+        <h2 class="section-heading" data-text="Milestones in My Learning Journey">
+          Milestones in My <span class="gradient-name">Learning Journey</span>
+        </h2>
+        <p class="section-desc">
+          Every certificate is an essential foundation in my technical journey. Validated by <strong>Infosys Springboard</strong> 
+          and supported by institutional partners including <strong>Arohan Institution (Pedabayalu Campus)</strong> and <strong>Fynity</strong>.
+        </p>
+      </div>
+
+      <!-- Filter Controls for Full Grid View -->
+      <div class="cert-filter-bar">
+        <button type="button" class="cert-filter-btn active" data-filter="all">All Certificates (5)</button>
+        <button type="button" class="cert-filter-btn" data-filter="frontend">Frontend &amp; Foundations</button>
+        <button type="button" class="cert-filter-btn" data-filter="backend">Backend &amp; Django</button>
+        <button type="button" class="cert-filter-btn" data-filter="responsive">Responsive Design</button>
+      </div>
+
+      <!-- Container rendered dynamically by certificates.js -->
+      <div class="certificates-viewport">
+        <div id="certificates-container" class="certificates-grid"></div>
+      </div>
+    </section>
+
+    <!-- 06 Right-to-Left Social Media & Contact Section -->
+    <section class="section-block contact-section" id="contact">
+      <div class="wipe-3d-label"><span>[ LABEL // 06 ]</span> GET IN TOUCH</div>
+      
+      <div class="contact-hero-wrap">
+        <h2 class="section-heading contact-title" data-text="Have a problem worth solving?">
+          Have a problem worth <span class="gradient-name">solving?</span>
+        </h2>
+        <a class="contact-email" href="mailto:gaddangi.jamandora5000@gmail.com">gaddangi.jamandora5000@gmail.com ↗</a>
+      </div>
+
+      <!-- Right-to-Left Continuous Moving Stream of Social Media Links -->
+      <div style="margin-bottom: 34px;">
+        <div style="font: 10px var(--mono); color: var(--green); letter-spacing: 0.14em; margin-bottom: 12px;">
+          ▶ CONNECT WITH GJD_AI_WORLD (STREAMING RIGHT TO LEFT):
+        </div>
+        <div class="marquee-wrapper-rtl">
+          <div class="marquee-track-rtl" style="animation-duration: 26s;">
+            <a class="social-marquee-item wipe-3d-card" href="https://github.com/GJD-AI-Worald" target="_blank" rel="noreferrer">
+              <span>🐙</span> GitHub / GJD-AI-Worald ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://www.linkedin.com/in/gaddangi-jaman-dora-950718450/" target="_blank" rel="noreferrer">
+              <span>💼</span> LinkedIn / Gaddangi Jaman Dora ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://www.youtube.com/@GJD_AI_World" target="_blank" rel="noreferrer">
+              <span>📺</span> YouTube / @GJD_AI_World ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://www.careerezi.com/u/ek-niranjan" target="_blank" rel="noreferrer">
+              <span>🚀</span> Careereiz / ek-niranjan ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://wa.me/qr/FMLBMMRQQBUDE1?s=v" target="_blank" rel="noreferrer">
+              <span>💬</span> WhatsApp / Direct Message ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="tel:+918500518654">
+              <span>📞</span> Call / +91 85005 18654
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=ll07fhp" target="_blank" rel="noreferrer">
+              <span>📸</span> Instagram / Follow ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://www.facebook.com/share/1E4uwjWPBQ/" target="_blank" rel="noreferrer">
+              <span>🌐</span> Facebook / Visit Page ↗
+            </a>
+            <!-- Duplicate for seamless loop -->
+            <a class="social-marquee-item wipe-3d-card" href="https://github.com/GJD-AI-Worald" target="_blank" rel="noreferrer">
+              <span>🐙</span> GitHub / GJD-AI-Worald ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://www.linkedin.com/in/gaddangi-jaman-dora-950718450/" target="_blank" rel="noreferrer">
+              <span>💼</span> LinkedIn / Gaddangi Jaman Dora ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://www.youtube.com/@GJD_AI_World" target="_blank" rel="noreferrer">
+              <span>📺</span> YouTube / @GJD_AI_World ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://www.careerezi.com/u/ek-niranjan" target="_blank" rel="noreferrer">
+              <span>🚀</span> Careereiz / ek-niranjan ↗
+            </a>
+            <a class="social-marquee-item wipe-3d-card" href="https://wa.me/qr/FMLBMMRQQBUDE1?s=v" target="_blank" rel="noreferrer">
+              <span>💬</span> WhatsApp / Direct Message ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <span>Designed with Purpose &amp; Code · Gaddangi Jaman Dora (GJD_AI_World) &copy; <span id="year"></span></span>
+        <div>
+          <a href="resume.html">PRINT / DOWNLOAD RESUME ↗</a>
+        </div>
+      </footer>
+    </section>
+
+  </div>
+
+  <!-- Interactive Certificate Lightbox Modal -->
+  <div id="cert-modal" class="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-cert-title">
+    <div id="cert-modal-backdrop" class="cert-modal-backdrop"></div>
+    <div class="cert-modal-dialog">
+      <button type="button" id="cert-modal-close" class="cert-modal-close" aria-label="Close modal">&times;</button>
+      
+      <div class="modal-media-col">
+        <img id="modal-cert-img" src="" alt="Certificate Preview" class="modal-cert-image">
+      </div>
+
+      <div class="modal-info-col">
+        <div class="modal-badge-row">
+          <span id="modal-cert-type" class="modal-badge"></span>
+          <span class="modal-badge" style="border-color: #80e5a9; color: #80e5a9;">Verified by QR</span>
+        </div>
+
+        <h3 id="modal-cert-title" class="modal-title"></h3>
+
+        <div class="modal-details-grid">
+          <div class="modal-details-item">
+            <span>ISSUING BODY</span>
+            <span id="modal-cert-issuer"></span>
+          </div>
+          <div class="modal-details-item">
+            <span>COMPLETION DATE</span>
+            <span id="modal-cert-date"></span>
+          </div>
+          <div class="modal-details-item" style="grid-column: 1 / -1;">
+            <span>SIGNATORY &amp; HEAD</span>
+            <span id="modal-cert-signatory"></span>
+          </div>
+          <div class="modal-details-item" style="grid-column: 1 / -1;">
+            <span>INSTITUTIONAL PARTNER</span>
+            <span id="modal-cert-partner"></span>
+          </div>
+        </div>
+
+        <div class="modal-journey-box">
+          <h4>LEARNING JOURNEY SIGNIFICANCE</h4>
+          <p id="modal-cert-journey"></p>
+        </div>
+
+        <div class="modal-skills-box">
+          <h4>PROFESSIONAL SKILLS GAINED</h4>
+          <ul id="modal-cert-skills" class="modal-skills-list"></ul>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <h4 style="font: 10px var(--mono); color: #798ea2; letter-spacing: 0.1em; margin: 0 0 8px;">TECH STACKS</h4>
+          <div id="modal-cert-tech" class="cert-stacks"></div>
+        </div>
+
+        <div class="modal-actions-bar">
+          <a id="modal-cert-pdf-btn" href="#" target="_blank" rel="noreferrer" class="modal-btn-pdf">
+            Download PDF ↗
+          </a>
+          <a id="modal-cert-verify-link" href="https://verify.onwingspan.com" target="_blank" rel="noreferrer" class="modal-btn-verify">
+            Verify on Wingspan ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="certificates.js"></script>
+  <script src="vault.js"></script>
+</body>
+</html>
